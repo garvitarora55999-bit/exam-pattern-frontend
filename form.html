@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exam details — GodpassKraye</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="container">
+
+    <!-- Brand -->
+    <div class="brand">
+      <span class="brand-godpass">Godpass</span><span class="brand-kraye">Kraye</span>
+    </div>
+
+    <!-- Intro -->
+    <section class="card">
+      <h2>Enter exam details</h2>
+      <p class="text-muted">
+        This analysis is based strictly on historical university exam papers.
+        Accuracy depends entirely on correct inputs. No assumptions are made.
+      </p>
+    </section>
+
+    <!-- Form -->
+    <form id="exam-form" class="card">
+
+      <label for="university">University</label>
+      <select id="university" name="university" required>
+        <option value="">Select university</option>
+        <option value="CCS University">CCS University</option>
+      </select>
+
+      <label for="course">Course</label>
+      <select id="course" name="course" required>
+        <option value="">Select course</option>
+      </select>
+
+      <label for="semester">Semester</label>
+      <select id="semester" name="semester" required>
+        <option value="">Select semester</option>
+      </select>
+
+      <label for="subject_code">Subject code</label>
+      <input
+        type="text"
+        id="subject_code"
+        name="subject_code"
+        placeholder="e.g. PHY-301"
+        required
+      />
+
+      <label for="exam_type">Exam type</label>
+      <select id="exam_type" name="exam_type" required>
+        <option value="">Select exam type</option>
+        <option value="internal">Internal</option>
+        <option value="external">External</option>
+      </select>
+
+      <label for="exam_year">Exam year</label>
+      <select id="exam_year" name="exam_year" required>
+        <option value="">Select year</option>
+      </select>
+
+      <a href="#" class="cta-button" onclick="document.getElementById('exam-form').requestSubmit(); return false;">
+        View analysis
+      </a>
+
+    </form>
+
+    <!-- Loading -->
+    <div id="loading" class="card text-center" style="display:none;">
+      <p class="text-muted">Analyzing historical exam data…</p>
+    </div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

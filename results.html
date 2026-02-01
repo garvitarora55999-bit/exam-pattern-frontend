@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analysis results · GodpassKraye</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- BRAND -->
+  <header class="container">
+    <div class="brand">
+      <span class="brand-godpass">Godpass</span><span class="brand-kraye">Kraye</span>
+    </div>
+  </header>
+
+  <!-- RESULTS PAGE -->
+  <main class="results-page">
+
+    <!-- HEADER -->
+    <section class="results-header">
+      <h1>Analysis results</h1>
+      <p>
+        These insights are derived strictly from historical university exam papers.
+        They highlight patterns of repetition — not predictions.
+      </p>
+    </section>
+
+    <!-- META -->
+    <section class="results-meta">
+      <p><strong>Syllabus version:</strong> <span id="syllabus-version">—</span></p>
+      <p><strong>Years analyzed:</strong> <span id="data-years">—</span></p>
+    </section>
+
+    <!-- HIGH PRIORITY -->
+    <section class="priority-section priority-high">
+      <h2>High priority topics</h2>
+      <p>Topics that have appeared most frequently across past exams.</p>
+      <div id="high-priority-results"></div>
+    </section>
+
+    <!-- MEDIUM PRIORITY -->
+    <section class="priority-section priority-medium">
+      <h2>Medium priority topics</h2>
+      <p>Topics with moderate but consistent historical presence.</p>
+      <div id="medium-priority-results"></div>
+    </section>
+
+    <!-- LOW PRIORITY -->
+    <section class="priority-section priority-low">
+      <h2>Low priority topics</h2>
+      <p>Topics that appeared infrequently, but should not be ignored.</p>
+      <div id="low-priority-results"></div>
+    </section>
+
+    <!-- ACTIONS -->
+    <section class="results-actions">
+      <a href="form.html" class="cta-button">Run another analysis</a>
+      <a href="index.html" class="button-secondary">Back to overview</a>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
